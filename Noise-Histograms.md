@@ -4,8 +4,8 @@
 
 The [Noise Histogram workflow](https://github.com/rysolis/torqus/actions/workflows/noise-histogram.yml) generates this page each time a change that can affect the noise lands on main. How the prediction is derived and how to read the histogram is explained in [Bootstrap Noise Bounds](Bootstrap-Noise-Bounds).
 
-- Commit: [`a6e44eb`](https://github.com/rysolis/torqus/commit/a6e44eb77258121c04f2568eecec7365390401f3)
-- Parameters: the 128-bit set fixed at the top of [`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/a6e44eb77258121c04f2568eecec7365390401f3/tools/noise_histogram/noise_histogram.cpp)
+- Commit: [`a832fa4`](https://github.com/rysolis/torqus/commit/a832fa48ef260f4a7ef33ec82353782ea21bf3b6)
+- Parameters: the 128-bit set fixed at the top of [`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/a832fa48ef260f4a7ef33ec82353782ea21bf3b6/tools/noise_histogram/noise_histogram.cpp)
 - Seed: 0
 
 ![noise histogram](https://raw.githubusercontent.com/wiki/rysolis/torqus/noise-histogram/noise.png)

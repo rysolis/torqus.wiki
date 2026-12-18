@@ -4,8 +4,8 @@
 
 このページは、雑音に影響しうる変更が main に入るたびに [Noise Histogram ワークフロー](https://github.com/rysolis/torqus/actions/workflows/noise-histogram.yml)が生成しています。予測の求め方とヒストグラムの読み方は [Bootstrap Noise Bounds](Bootstrap-Noise-Bounds-ja) で説明しています。
 
-- コミット: [`a6e44eb`](https://github.com/rysolis/torqus/commit/a6e44eb77258121c04f2568eecec7365390401f3)
-- パラメータ：[`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/a6e44eb77258121c04f2568eecec7365390401f3/tools/noise_histogram/noise_histogram.cpp) の冒頭に固定した 128-bit のパラメータ
+- コミット: [`a832fa4`](https://github.com/rysolis/torqus/commit/a832fa48ef260f4a7ef33ec82353782ea21bf3b6)
+- パラメータ：[`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/a832fa48ef260f4a7ef33ec82353782ea21bf3b6/tools/noise_histogram/noise_histogram.cpp) の冒頭に固定した 128-bit のパラメータ
 - seed: 0
 
 ![noise histogram](https://raw.githubusercontent.com/wiki/rysolis/torqus/noise-histogram/noise.png)
