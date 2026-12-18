@@ -4,22 +4,32 @@
 
 このページは、雑音に影響しうる変更が main に入るたびに [Noise Histogram ワークフロー](https://github.com/rysolis/torqus/actions/workflows/noise-histogram.yml)が生成しています。予測の求め方とヒストグラムの読み方は [Bootstrap Noise Bounds](Bootstrap-Noise-Bounds-ja) で説明しています。
 
-- コミット: [`967bb0c`](https://github.com/rysolis/torqus/commit/967bb0cee153dbca87199604c936aec02eaad271)
-- パラメータ：[`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/967bb0cee153dbca87199604c936aec02eaad271/tools/noise_histogram/noise_histogram.cpp) の冒頭に固定した 128-bit のパラメータ
+- コミット: [`12b54cc`](https://github.com/rysolis/torqus/commit/12b54cc635f09ddcde56fc03158bfc648b1f09e9)
 - seed: 0
+
+パラメータ（[`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/12b54cc635f09ddcde56fc03158bfc648b1f09e9/tools/noise_histogram/noise_histogram.cpp) の冒頭に固定）：
+
+| Torus | Lwe n | Lwe alpha | Rlwe N | Rlwe alpha | Bg | l | KeySwitch K | t |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 32 bit | 630 | 2⁻¹⁵ | 1024 | 2⁻²⁵ | 16 | 7 | 2 | 11 |
 
 ![noise histogram](https://raw.githubusercontent.com/wiki/rysolis/torqus/noise-histogram/noise.png)
 
 ゲート出力の予測 σ：8.49×10⁻³。
 
-| ゲート | 出力の数 | 実測 RMS | 実測の平均 | 最大 \|誤差\| |
-| --- | --- | --- | --- | --- |
-| AND | 100 | 3.77×10⁻³ | −1.17×10⁻³ | 1.16×10⁻² |
-| OR | 100 | 3.62×10⁻³ | −9.11×10⁻⁴ | 1.07×10⁻² |
-| AND-NOT | 100 | 4.17×10⁻³ | −1.93×10⁻³ | 1.02×10⁻² |
-| XOR | 100 | 3.54×10⁻³ | −1.18×10⁻³ | 9.97×10⁻³ |
-| **全体** | 400 | 3.78×10⁻³ | −1.30×10⁻³ | 1.16×10⁻² |
+| ゲート出力の数 | 実測 RMS | 実測の平均 | 最大 \|誤差\| |
+| --- | --- | --- | --- |
+| 400 | 3.78×10⁻³ | -1.30×10⁻³ | 1.16×10⁻² |
 
-誤った bit に復号されたゲート出力：0 個。
+## 失敗確率
+
+ゲートは、bootstrap する位相が余裕を外れると失敗します。「予測」は予測した出力の分散から、「実測から」は上で全ゲート出力について測った平均二乗誤差（平均のずれを含む）をその代わりに使って求めた値です。modulus switch の項はどちらも予測値です。どちらも位相の誤差をガウス分布とみなしています。
+
+| ゲート | 余裕 | 予測の log2 p_fail | 実測から |
+| --- | --- | --- | --- |
+| AND / OR / AND-NOT | 1/8 | -65.6 | -174.5 |
+| XOR | 1/4 | -77.1 | -301.3 |
+
+実際の結果：400 個のゲート出力のうち、誤った bit に復号されたものは 0 個。
 
 生データ: [noise.csv](https://raw.githubusercontent.com/wiki/rysolis/torqus/noise-histogram/noise.csv)
