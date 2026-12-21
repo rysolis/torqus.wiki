@@ -4,10 +4,10 @@
 
 このページは、雑音に影響しうる変更が main に入るたびに [Noise Histogram ワークフロー](https://github.com/rysolis/torqus/actions/workflows/noise-histogram.yml)が生成しています。予測の求め方とヒストグラムの読み方は [Bootstrap Noise Bounds](Bootstrap-Noise-Bounds-ja) で説明しています。
 
-- コミット: [`658d4b8`](https://github.com/rysolis/torqus/commit/658d4b86988118b297a05a8b5810ef393b7042df)
+- コミット: [`7b473bb`](https://github.com/rysolis/torqus/commit/7b473bb35413d7e80b0e3c115987f16b6f1ccddb)
 - seed: 0
 
-パラメータ（[`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/658d4b86988118b297a05a8b5810ef393b7042df/tools/noise_histogram/noise_histogram.cpp) の冒頭に固定）：
+パラメータ（[`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/7b473bb35413d7e80b0e3c115987f16b6f1ccddb/tools/noise_histogram/noise_histogram.cpp) の冒頭に固定）：
 
 | Torus | Lwe n | Lwe alpha | Rlwe N | Rlwe alpha | Bg | l | KeySwitch K | t |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@
 
 | ゲート出力の数 | 実測 RMS | 実測の平均 | 最大 \|誤差\| |
 | --- | --- | --- | --- |
-| 400 | 3.97×10⁻³ | 1.31×10⁻⁴ | 1.35×10⁻² |
+| 400 | 3.72×10⁻³ | -2.06×10⁻⁴ | 1.19×10⁻² |
 
 ## 失敗確率
 
@@ -27,8 +27,8 @@
 
 | ゲート | 余裕 | 予測の log2 p_fail | 実測から |
 | --- | --- | --- | --- |
-| AND / OR / AND-NOT | 1/8 | -78.4 | -151.9 |
-| XOR | 1/4 | -100.0 | -268.5 |
+| AND / OR / AND-NOT | 1/8 | -78.4 | -159.8 |
+| XOR | 1/4 | -100.0 | -294.5 |
 
 実際の結果：400 個のゲート出力のうち、誤った bit に復号されたものは 0 個。
 

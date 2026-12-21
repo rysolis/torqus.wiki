@@ -4,10 +4,10 @@
 
 The [Noise Histogram workflow](https://github.com/rysolis/torqus/actions/workflows/noise-histogram.yml) generates this page each time a change that can affect the noise lands on main. How the prediction is derived and how to read the histogram is explained in [Bootstrap Noise Bounds](Bootstrap-Noise-Bounds).
 
-- Commit: [`658d4b8`](https://github.com/rysolis/torqus/commit/658d4b86988118b297a05a8b5810ef393b7042df)
+- Commit: [`7b473bb`](https://github.com/rysolis/torqus/commit/7b473bb35413d7e80b0e3c115987f16b6f1ccddb)
 - Seed: 0
 
-Parameters, fixed at the top of [`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/658d4b86988118b297a05a8b5810ef393b7042df/tools/noise_histogram/noise_histogram.cpp):
+Parameters, fixed at the top of [`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/7b473bb35413d7e80b0e3c115987f16b6f1ccddb/tools/noise_histogram/noise_histogram.cpp):
 
 | Torus | Lwe n | Lwe alpha | Rlwe N | Rlwe alpha | Bg | l | KeySwitch K | t |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ Predicted σ of a gate output: 7.28×10⁻³.
 
 | Gate outputs | Measured RMS | Measured mean | Max \|error\| |
 | --- | --- | --- | --- |
-| 400 | 3.97×10⁻³ | 1.31×10⁻⁴ | 1.35×10⁻² |
+| 400 | 3.72×10⁻³ | -2.06×10⁻⁴ | 1.19×10⁻² |
 
 ## Failure probability
 
@@ -27,8 +27,8 @@ A gate fails when the phase it bootstraps leaves its margin. "Predicted" uses th
 
 | Gate | Margin | Predicted log2 p_fail | From measurement |
 | --- | --- | --- | --- |
-| AND / OR / AND-NOT | 1/8 | -78.4 | -151.9 |
-| XOR | 1/4 | -100.0 | -268.5 |
+| AND / OR / AND-NOT | 1/8 | -78.4 | -159.8 |
+| XOR | 1/4 | -100.0 | -294.5 |
 
 Observed: 0 of 400 gate outputs decrypted to the wrong bit.
 
