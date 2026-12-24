@@ -4,10 +4,10 @@
 
 The [Noise Histogram workflow](https://github.com/rysolis/torqus/actions/workflows/noise-histogram.yml) generates this page each time a change that can affect the noise lands on main. How the prediction is derived and how to read the histogram is explained in [Bootstrap Noise Bounds](Bootstrap-Noise-Bounds).
 
-- Commit: [`99d82c5`](https://github.com/rysolis/torqus/commit/99d82c51a1cda48da800a68ea96132821e67df3c)
+- Commit: [`d47d6b0`](https://github.com/rysolis/torqus/commit/d47d6b07f57e3aaf1e0dc54ebb9156dae75b598f)
 - Seed: 0
 
-Parameters, fixed at the top of [`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/99d82c51a1cda48da800a68ea96132821e67df3c/tools/noise_histogram/noise_histogram.cpp):
+Parameters, fixed at the top of [`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/d47d6b07f57e3aaf1e0dc54ebb9156dae75b598f/tools/noise_histogram/noise_histogram.cpp):
 
 | Torus | Lwe n | Lwe alpha | Rlwe N | Rlwe alpha | Bg | l | KeySwitch K | t |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
