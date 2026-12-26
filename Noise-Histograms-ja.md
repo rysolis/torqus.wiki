@@ -4,10 +4,10 @@
 
 このページは、雑音に影響しうる変更が main に入るたびに [Noise Histogram ワークフロー](https://github.com/rysolis/torqus/actions/workflows/noise-histogram.yml)が生成しています。予測の求め方とヒストグラムの読み方は [Bootstrap Noise Bounds](Bootstrap-Noise-Bounds-ja) で説明しています。
 
-- コミット: [`5e49aa2`](https://github.com/rysolis/torqus/commit/5e49aa2f04f5eb220e4baf47392472e2009eb8b1)
+- コミット: [`4cf36f9`](https://github.com/rysolis/torqus/commit/4cf36f9c6b64414b0a7c9b726ccd706a34ce977b)
 - seed: 0
 
-パラメータ（[`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/5e49aa2f04f5eb220e4baf47392472e2009eb8b1/tools/noise_histogram/noise_histogram.cpp) の冒頭に固定）：
+パラメータ（[`noise_histogram.cpp`](https://github.com/rysolis/torqus/blob/4cf36f9c6b64414b0a7c9b726ccd706a34ce977b/tools/noise_histogram/noise_histogram.cpp) の冒頭に固定）：
 
 | Torus | Lwe n | Lwe alpha | Rlwe N | Rlwe alpha | Bg | l | KeySwitch K | t |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
